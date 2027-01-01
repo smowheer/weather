@@ -1,0 +1,15 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/w_root" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@drawable/widget_bg" android:orientation="vertical" android:gravity="center_vertical"
+    android:paddingHorizontal="14dp" android:paddingVertical="8dp">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical">
+        <ImageView android:id="@+id/w_icon" android:layout_width="44dp" android:layout_height="44dp" android:src="@drawable/wx_partly_cloudy_day" android:contentDescription="@null" />
+        <TextView android:id="@+id/w_temp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="8dp" android:text="–°" android:textColor="@color/widget_text" android:textSize="30sp" android:maxLines="1" />
+        <LinearLayout android:id="@+id/w_side" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginStart="10dp" android:orientation="vertical">
+            <TextView android:id="@+id/w_place" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/app_name" android:textColor="@color/widget_text" android:textSize="13sp" android:maxLines="1" android:ellipsize="end" />
+            <TextView android:id="@+id/w_range" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="@color/widget_text2" android:textSize="12sp" android:maxLines="1" android:ellipsize="end" />
+        </LinearLayout>
+    </LinearLayout>
+    <TextView android:id="@+id/w_note" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="@color/widget_warn" android:textSize="12sp" android:textStyle="bold" android:maxLines="1" android:ellipsize="end" android:visibility="gone" />
+    <LinearLayout android:id="@+id/w_hours" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="2dp" android:orientation="horizontal" />
+</LinearLayout>

@@ -1,0 +1,7 @@
+<resources>
+    <color name="launcher_bg">#1565C0</color>
+    <color name="widget_bg">#F2F5F9FF</color>
+    <color name="widget_text">#10202E</color>
+    <color name="widget_text2">#4A5B6B</color>
+    <color name="widget_warn">#B3261E</color>
+</resources>
